@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  stp_visualizer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: stp_visualizer_app
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app
+    restart: unless-stopped
